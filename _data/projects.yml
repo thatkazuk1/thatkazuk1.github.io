@@ -6,6 +6,14 @@
   stack: [TypeScript, React.js, Vite, Graphlib, Playwright]
   href: "https://patchloom.kazuki.uk"
 
+- name: SureSchool
+  start: "2026-09"
+  status: active
+  year: "2026 — now"
+  desc: "Self-hosted university results tracker for Nigerian families. Built because results usually live in screenshots, WhatsApp messages and half-finished spreadsheets. Students enter their own scores and see their GPA and CGPA update as they type, and guardians get a read-only view with alerts when a GPA drops."
+  stack: [TypeScript, NestJS, React.js, PostgreSQL, Prisma, Redis]
+  href: "https://school.kazuki.uk/"
+
 - name: Fukushima
   start: "2026-08"
   status: active
