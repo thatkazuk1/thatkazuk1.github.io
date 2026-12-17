@@ -6,6 +6,10 @@
   <div class="timeline__what">
     <h2 class="timeline__title">{% if include.p.href %}<a href="{{ include.p.href }}" target="_blank" rel="noopener">{{ include.p.name }}</a>{% else %}{{ include.p.name }}{% endif %}</h2>
     {{ include.p.desc }}
-    <span class="timeline__stack">{{ include.p.stack | join: ", " }}</span>
+    <ul class="timeline__stack" aria-label="Stack">
+      {% for tech in include.p.stack %}
+      <li class="stack-pill"><svg class="stack-pill__icon" aria-hidden="true"><use href="#stack-{{ site.data.stack_icons.names[tech] | default: 'default' }}"/></svg>{{ tech }}</li>
+      {% endfor %}
+    </ul>
   </div>
 </li>
