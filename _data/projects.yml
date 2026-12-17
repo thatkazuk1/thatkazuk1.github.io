@@ -20,7 +20,7 @@
   year: "2026 — now"
   desc: "A dynamic-island Quickshell shell for Hyprland — one morphing pill per monitor, every surface grown from the pill itself."
   stack: [Shell-Scripting, QML, JavaScript, Quickshell, Hyprland]
-  href: "https://github.com/thatkazuk1/fukushima"
+  href: "https://fukushima.kazuki.uk"
 
 - name: Oriweave
   start: "2026-03"
